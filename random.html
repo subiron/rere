@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>loadig</title>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-NVYJXCJNY8"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'G-NVYJXCJNY8');
+    </script>
+</head>
+<body>
+<h1><span id="countdown">5</span> s</h1>
+
+<script>
+    let seconds = 3;
+    const display = document.getElementById('countdown');
+
+    const timer = setInterval(() => {
+        seconds--;
+        display.textContent = seconds;
+        if (seconds <= 0) {
+            clearInterval(timer);
+            window.location.href = "https://en.wikipedia.org/wiki/Special:Random";
+        }
+    }, 1000);
+</script>
+</body>
+</html>
